@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduFun</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .nav-bar{
+            height: 10%;
+            width: 100%;
+            background-color: blanchedalmond;
+            box-shadow: 2px 2px 20px 2px gray;
+            position: fixed;
+
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+        }
+        .logo{
+            display: flex;
+        }
+        .logo-style{
+            width:50px;
+            margin: 15px 10px;
+        }
+        .logo-name{
+            margin: 20px 10px;
+        }
+        .logo-name-style{
+            font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            font-size: 35px;
+        }
+        .nav-links{
+            width: 30%;
+            margin: 15px 5px;
+        }
+        .nav-links-style{
+            display: flex;
+            justify-content: space-between;
+            list-style: none;
+            font-size: 25px;
+            margin-top: 10px;
+            text-decoration: none;
+        }
+        .nav-links-style li a{
+            text-decoration: none;
+            color: black;
+            transition: 0.1s;
+            display: inline-block;
+            
+        }
+        .nav-links-style li a:hover{
+            transform: scale(1.1);
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+    <nav class="navbar">
+        <div class="logo">
+            <img src="./image/artificial-intelligence.png" class="logo-style">
+            <div class="logo-name">
+                <h2 class="logo-name-style">EduFun</h2>
+                <p>The Learning Platform </p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <ul class="nav-links-style">
+                <li><a href="./index.html">Home</a></li>
+                <li><a href="./pages/spaceship.html">Spaceship</a></li>
+                <li><a href="./pages/about.html">About</a></li>
+                <li><a href="./pages/contact.html">Contact</a></li>
+                <li><a href="./pages/login.html">Log in</a></li>
+            </ul>
+        </div>
+    </nav>
+    </div>
+    <div class="home-info">
+
+    </div>
+</body>
+</html> 
